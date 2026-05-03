@@ -1,0 +1,10 @@
+.DS_Store
+.idea/
+.vscode/
+.obsidian/
+*.swp
+*.swo
+*~
+node_modules/
+.env
+.env.local
